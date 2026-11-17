@@ -1,0 +1,965 @@
+@import url('armands-ui.css?v=1.7');
+
+/* Ez a fájl az oldalspecifikus stílus; a token-séma és a
+   primitívek szerződése: armands-ui.css fejléce. Színek csak tokenekben. */
+/* Szín-tokenek: az armands-ui v0.9 közös palettájából (armands-ui.css végén) */
+/* -- CSS Reset -- */
+
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 100%;
+  font: inherit;
+  vertical-align: baseline;
+}
+
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+menu,
+nav,
+section {
+  display: block;
+}
+
+body {
+  line-height: 1;
+}
+
+ol,
+ul {
+  list-style: none;
+}
+
+blockquote,
+q {
+  quotes: none;
+}
+
+blockquote:before,
+blockquote:after,
+q:before,
+q:after {
+  content: '';
+  content: none;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  -moz-font-feature-settings: "liga" on;
+  font-feature-settings: "liga" on;
+  margin: 0;
+}
+
+img.alignright {
+  float: right;
+}
+
+img.alignleft {
+  float: left;
+}
+
+img.aligncenter {
+  clear: both;
+  display: block;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+body {
+  background-color: var(--accent-text);
+  border-style: none;
+}
+
+body,
+p,
+a,
+a:hover {
+  color: var(--bg-alt);
+}
+
+a {
+  text-decoration: none;
+  border: none;
+  border-style: none;
+  box-shadow: none;
+}
+
+
+/* -- Content -- */
+
+@-webkit-keyframes fadein {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fadein {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+html {
+  background-color: var(--bg);
+}
+
+body.page-landing {
+  background-color: var(--bg);
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 400;
+  font-size: 21px;
+  line-height: 33px;
+  letter-spacing: -0.2px;
+  color: var(--muted);
+  -webkit-animation: fadein 2s;
+  animation: fadein 2s;
+}
+
+body.page-landing p {
+  color: var(--muted);
+  padding-bottom: 40px;
+}
+
+.sp-landing {
+  /* 100% (nem 100vw): a helyfoglaló görgetősáv ne tolja ki az oldalt vízszintesen */
+  width: 100%;
+  height: 100vh;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+}
+
+@media (max-width: 800px) {
+  .sp-landing {
+    height: auto;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+  }
+}
+
+.sp-landing .image {
+  width: 50%;
+  height: 100vh;
+  background-position: center center;
+  background-size: cover;
+}
+
+@media (max-width: 800px) {
+  .sp-landing .image {
+    height: 80vh;
+    width: 100%;
+  }
+}
+
+.sp-landing .content {
+  background-color: var(--bg-alt);
+  width: 50%;
+  min-height: 100vh;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-box-align: stretch;
+  -ms-flex-align: stretch;
+  align-items: stretch;
+  overflow: auto;
+}
+
+@media (max-width: 800px) {
+  .sp-landing .content {
+    width: 100%;
+    height: auto;
+  }
+}
+
+.sp-landing .content .center {
+  padding-top: 56px;
+  padding-left: 64px;
+  padding-right: 64px;
+  padding-bottom: 80px;
+  max-width: 720px;
+  margin: auto;
+}
+
+@media (max-width: 1200px) {
+  .sp-landing .content .center {
+    padding-top: 36px;
+    padding-left: 60px;
+    padding-right: 60px;
+    padding-bottom: 60px;
+  }
+}
+
+@media (max-width: 800px) {
+  .sp-landing .content .center {
+    padding-top: 16px;
+    padding-left: 40px;
+    padding-right: 40px;
+    padding-bottom: 40px;
+  }
+}
+
+
+.introduction h1 {
+  font-weight: 400;
+  text-transform: uppercase;
+  font-size: 16px;
+  line-height: 16px;
+  margin-bottom: 28px;
+  letter-spacing: 0.4px;
+  color: var(--h1);
+}
+
+
+
+@media (max-width: 1200px) {
+  .biography {
+    padding: 30px 0;
+  }
+}
+
+@media (max-width: 800px) {
+  .biography {
+    padding: 20px 0;
+  }
+}
+
+
+
+
+.social-media-profiles {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+
+/* Oszlopok balra igazítva (eredeti), a blokkok szétosztva a gomb széléig */
+.social-media-profiles .social-media-profile {
+  text-align: left;
+}
+
+@media (max-width: 500px) {
+  .social-media-profiles .social-media-profile {
+    width: 90%;
+  }
+}
+
+.social-media-profiles .social-media-profile h3 {
+  font-weight: 400;
+  text-transform: uppercase;
+  font-size: 11px;
+  line-height: 11px;
+  margin-bottom: 20px;
+  color: var(--muted);
+  letter-spacing: 2px;
+  /* AAA kontraszt: a 0.5-ös opacity a sötét háttéren ~3:1 arányt adott */
+  opacity: 0.85;
+}
+
+
+
+
+
+.button-cta {
+  /* armands-ui v0.3 .au-pill--bordered-ra épül; dev-extrák: */
+  font-family: 'Montserrat', sans-serif;
+  font-size: 17px;
+  text-transform: uppercase;
+}
+
+/* CTA gomb (kapcsolat) */
+
+
+
+
+/* montserrat-regular - latin-ext_latin */
+
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url('../fonts/google-webfonts/eot/montserrat-v12-latin-ext_latin-regular.eot');
+  /* IE9 Compat Modes */
+  src: local('Montserrat Regular'), local('Montserrat-Regular'), url('../fonts/google-webfonts/eot/montserrat-v12-latin-ext_latin-regular.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+  url('../fonts/google-webfonts/woff2/montserrat-v12-latin-ext_latin-regular.woff2') format('woff2'), /* Super Modern Browsers */
+  url('../fonts/google-webfonts/woff/montserrat-v12-latin-ext_latin-regular.woff') format('woff'), /* Modern Browsers */
+  url('../fonts/google-webfonts/truetype/montserrat-v12-latin-ext_latin-regular.ttf') format('truetype'), /* Safari, Android, iOS */
+  url('../fonts/google-webfonts/svg/montserrat-v12-latin-ext_latin-regular.svg#Montserrat') format('svg');
+  /* Legacy iOS */
+}
+
+
+/* montserrat-600 - latin-ext_latin */
+
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+  src: url('../fonts/google-webfonts/eot/montserrat-v12-latin-ext_latin-600.eot');
+  /* IE9 Compat Modes */
+  src: local('Montserrat SemiBold'), local('Montserrat-SemiBold'), url('../fonts/google-webfonts/eot/montserrat-v12-latin-ext_latin-600.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+  url('../fonts/google-webfonts/woff2/montserrat-v12-latin-ext_latin-600.woff2') format('woff2'), /* Super Modern Browsers */
+  url('../fonts/google-webfonts/woff/montserrat-v12-latin-ext_latin-600.woff') format('woff'), /* Modern Browsers */
+  url('../fonts/google-webfonts/truetype/montserrat-v12-latin-ext_latin-600.ttf') format('truetype'), /* Safari, Android, iOS */
+  url('../fonts/google-webfonts/svg/montserrat-v12-latin-ext_latin-600.svg#Montserrat') format('svg');
+  /* Legacy iOS */
+}
+
+
+/* lora-regular - latin-ext_latin */
+
+@font-face {
+  font-family: 'Lora';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url('../fonts/google-webfonts/eot/lora-v12-latin-ext_latin-regular.eot');
+  /* IE9 Compat Modes */
+  src: local('Lora Regular'), local('Lora-Regular'), url('../fonts/google-webfonts/eot/lora-v12-latin-ext_latin-regular.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+  url('../fonts/google-webfonts/woff2/lora-v12-latin-ext_latin-regular.woff2') format('woff2'), /* Super Modern Browsers */
+  url('../fonts/google-webfonts/woff/lora-v12-latin-ext_latin-regular.woff') format('woff'), /* Modern Browsers */
+  url('../fonts/google-webfonts/truetype/lora-v12-latin-ext_latin-regular.ttf') format('truetype'), /* Safari, Android, iOS */
+  url('../fonts/google-webfonts/svg/lora-v12-latin-ext_latin-regular.svg#Lora') format('svg');
+  /* Legacy iOS */
+}
+
+
+/* Footer links */
+
+
+@media (max-width: 500px) {
+  .footer-links .footer-link {
+    width: 90%;
+  }
+}
+
+
+
+
+
+
+/* Navigation links */
+
+
+@media (max-width: 500px) {
+  .navigation-links-links .navigation-link-link {
+    width: 90%;
+  }
+}
+
+
+
+
+
+
+picture {
+  width: 100%;
+  height: 100%;
+  display: flex;
+}
+
+picture img {
+  object-fit: cover;
+  height: auto;
+  width: 100%;
+}
+
+
+/* Privacy policy text */
+
+
+@media (max-width: 1200px) {
+  .privacy-policy-text {
+    padding: 30px 0;
+  }
+}
+
+@media (max-width: 800px) {
+  .privacy-policy-text {
+    padding: 20px 0;
+  }
+}
+
+
+
+
+.privacy-policy-text p {
+  line-height: 32px
+}
+
+
+
+/* Privacy policy print button */
+
+.button-privacy-policy-print {
+  background-color: var(--accent);
+  border: 6px solid var(--accent);
+  display: inline-block;
+  cursor: pointer;
+  color: var(--accent-text);
+  font-family: 'Montserrat', sans-serif;
+  font-size: 17px;
+  text-transform: uppercase;
+  padding: 16px 76px;
+  width: 100%;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 42px;
+  -moz-border-radius: 42px;
+  -webkit-border-radius: 42px;
+  -moz-box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+.button-privacy-policy-print:hover {
+  border-radius: 42px;
+  -moz-border-radius: 42px;
+  -webkit-border-radius: 42px;
+  background-color: transparent;
+  -moz-box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+  border: 6px solid var(--border);
+  padding: 16px 76px;
+  text-transform: uppercase
+}
+
+
+
+
+/*Cookie Policy */
+
+
+@media (max-width: 1200px) {
+  .cookie-policy-text {
+    padding: 30px 0;
+  }
+}
+
+@media (max-width: 800px) {
+  .cookie-policy-text {
+    padding: 20px 0;
+  }
+}
+
+
+
+
+.cookie-policy-text p {
+  line-height: 32px
+}
+
+
+/*Cookie policy print button */
+
+.button-cookie-policy-print {
+  background-color: var(--accent);
+  border: 6px solid var(--accent);
+  display: inline-block;
+  cursor: pointer;
+  color: var(--accent-text);
+  font-family: 'Montserrat', sans-serif;
+  font-size: 17px;
+  text-transform: uppercase;
+  padding: 16px 76px;
+  width: 100%;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 42px;
+  -moz-border-radius: 42px;
+  -webkit-border-radius: 42px;
+  -moz-box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+.button-cookie-policy-print:hover {
+  border-radius: 42px;
+  -moz-border-radius: 42px;
+  -webkit-border-radius: 42px;
+  background-color: transparent;
+  -moz-box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+  border: 6px solid var(--border);
+  padding: 16px 76px;
+  text-transform: uppercase
+}
+
+
+
+
+/* Button contact (header in index) */
+
+
+
+/* Contact form button */
+
+.button-contact-submit {
+  /* armands-ui v0.3 .au-pill--bordered-ra épül (a 0.35em itt pont 6px @17px);
+     dev-extrák: */
+  width: 100%;
+  padding: 16px 76px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 17px;
+  text-transform: uppercase;
+}
+.button-contact-submit:hover { background-color: transparent; }
+.button-contact-submit:active { position: relative; top: 4px; }
+.button-contact-submit:focus { outline: none; }
+
+
+/*Contact form*/
+
+
+@media (max-width: 1200px) {
+  .contact {
+    padding: 30px 0;
+  }
+}
+
+@media (max-width: 800px) {
+  .contact {
+    padding: 20px 0;
+  }
+}
+
+
+
+
+
+.text-form-contact input {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+}
+
+/* Hide ReCaptcha badge */
+
+
+
+input[type="file"] {
+  display: none;
+}
+
+
+[type="file"] {
+  height: 0;
+  overflow: hidden;
+}
+
+[type="file"] + label {
+  background: var(--accent);
+  border: 5px dashed var(--muted);
+  border-radius: 5px;
+  color: var(--accent-text);
+  cursor: pointer;
+  display: inline-block;
+  font-family: 'Poppins', sans-serif;
+  font-size: inherit;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  outline: none;
+  padding: 1rem 50px;
+  position: relative;
+  -webkit-transition: all 0.3s;
+  transition: all 0.3s;
+  vertical-align: middle;
+}
+[type="file"] + label.btn-upload {
+  background-color: var(--accent);
+  border-radius: 0;
+  overflow: hidden;
+  width: 100%;
+  height: 300px;
+  box-sizing: border-box;
+}
+[type="file"] + label.btn-upload span {
+  display: inline-block;
+  height: 100%;
+  -webkit-transition: all 0.3s;
+  transition: all 0.3s;
+  width: 100%;
+}
+[type="file"] + label.btn-upload::before {
+  color: var(--accent-text);
+  content: "\f382";
+  font-family: "Font Awesome 5 Free";
+  font-size: 600%;
+  height: 100%;
+  left: 0;
+  line-height: 2.6;
+  position: absolute;
+  top: -180%;
+  -webkit-transition: all 0.3s;
+  transition: all 0.3s;
+  width: 100%;
+}
+[type="file"] + label.btn-upload:hover {
+  background-color: var(--link-hover);
+}
+[type="file"] + label.btn-upload:hover span {
+  -webkit-transform: translateY(300%);
+  transform: translateY(300%);
+}
+[type="file"] + label.btn-upload:hover::before {
+  top: 0;
+}
+
+
+/*Country flags */
+
+
+/* Language Selector */
+
+/* ---------- 3D hero réteg (2026-os bővítés) ---------- */
+
+.sp-landing {
+  position: relative;
+}
+
+#hero-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.sp-landing .image {
+  position: relative;
+  z-index: 0;
+}
+
+.sp-landing .content {
+  position: relative;
+  z-index: 2;
+}
+
+.no-canvas #hero-canvas {
+  display: none;
+}
+
+/* Ambient por átsütése a tartalmi panelen */
+.sp-landing .content {
+  background-color: var(--overlay-bg);
+}
+
+/* 3D / rajz váltógomb a fotó felett */
+.sp-landing .image #view-toggle {
+  position: absolute;
+  right: 14px;
+  bottom: 14px;
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 14px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 12px;
+  letter-spacing: 0.4px;
+  color: #dddddd;
+  background: var(--overlay-bg-soft);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+.sp-landing .image #view-toggle:hover {
+  background: var(--overlay-bg-strong);
+  color: var(--accent);
+}
+
+/* Gépelő kurzor */
+@keyframes tw-blink {
+  0%, 55% { opacity: 1; }
+  56%, 100% { opacity: 0; }
+}
+
+
+
+/* Nyelvválasztó dropdown (blog-minta) + hamburger panel */
+
+/* Topbar: a tartalomsáv tetején (asztali), mobilon off-canvas panel */
+
+/* ============ Portfólió (.dev) ============ */
+/* Vízszintes odébbcsúszás kizárva (classikus scrollbars mellett is) */
+html, body { overflow-x: clip; }
+.site-main { padding: 1.5rem clamp(0.8rem, 3vw, 1.6rem) 2rem; }
+.wrap { width: min(calc(100% - 2rem), var(--au-container)); margin-inline: auto; }
+.section-title {
+  /* armands-ui .au-section-title-ra épül; dev-extrák: */
+  margin: 1.5rem 0 1rem;
+  padding-bottom: 0.5rem;
+}
+.button-cta--small {
+  width: auto; padding: 10px 28px; font-size: 0.85rem; display: inline-block;
+}
+.biography a.button-cta--small:hover,
+.button-cta--small:hover { padding: 10px 28px; }
+
+/* Projekt-kártyák */
+.project-grid {
+  display: grid; gap: 1.2rem;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr));
+}
+
+/* DEV-03: keskenyebb nézeten már 1 oszlop (a magas, csonka kártyák elkerülésére) */
+@media only screen and (max-width: 900px) {
+  .project-grid { grid-template-columns: 1fr; }
+}
+.project-card {
+  /* armands-ui v0.3 .au-card-ra épül; dev-extrák: */
+  padding: 1.2rem 1.3rem;
+  gap: 0.7rem;
+}
+.project-card:hover { border-color: var(--accent); }
+.project-card--featured { border-left: 3px solid var(--accent); }
+.project-card__head { display: flex; align-items: flex-start; justify-content: space-between; gap: 0.8rem; }
+.project-card__title { font-size: 1.08rem; font-weight: 700; margin: 0; }
+.project-card__title a { color: var(--text); text-decoration: none; }
+.project-card__title a:hover { color: var(--accent); }
+.project-card__badge {
+  flex-shrink: 0; font-size: 0.68rem; font-weight: 700; text-transform: uppercase;
+  letter-spacing: 1px; padding: 3px 10px; border-radius: 20px;
+}
+.project-card__badge--software { background: var(--accent); color: var(--accent-text); }
+.project-card__badge--homelab { background: transparent; color: var(--accent); border: 1px solid var(--accent); }
+.project-card__summary { color: var(--muted); font-size: 0.92rem; line-height: 1.55; margin: 0; flex: 1; }
+.project-card__tags { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; margin: 0; padding: 0; }
+
+.project-card__links { display: flex; flex-wrap: wrap; gap: 1rem; padding-top: 0.4rem; }
+.project-card__links a {
+  color: var(--muted); font-size: 0.85rem; font-weight: 600; text-decoration: none;
+  display: inline-flex; align-items: center; gap: 6px; min-height: 32px;
+}
+.project-card__links a:hover { color: var(--accent); }
+
+/* Szűrősáv */
+.filter-bar { display: flex; gap: 0.6rem; margin: 1.5rem 0 1.8rem; flex-wrap: wrap; }
+.filter-btn {
+  background: transparent; border: 1px solid var(--border); border-radius: 6px;
+  color: var(--muted); cursor: pointer; font-size: 0.88rem; font-weight: 600;
+  padding: 0 1rem; min-height: 44px; font-family: inherit;
+}
+.filter-btn:hover { border-color: var(--accent); color: var(--accent); }
+.filter-btn.is-active { background: var(--accent); border-color: var(--accent); color: var(--accent-text); }
+.filter-empty { color: var(--muted); padding: 2rem 0; text-align: center; }
+
+/* Részletes aloldal */
+.project-detail__back { margin: 0 0 1.5rem; }
+.project-detail__back a { color: var(--muted); text-decoration: none; font-size: 0.9rem; font-weight: 600; }
+.project-detail__back a:hover { color: var(--accent); }
+.project-detail__title { font-size: 2rem; font-weight: 700; margin: 0; color: var(--text); }
+.project-detail__body { color: var(--muted); line-height: 1.7; margin: 1.2rem 0 1.8rem; }
+.project-detail__body h2, .project-detail__body h3 { color: var(--text); margin-top: 1.6rem; }
+.project-detail__body a { color: var(--link); }
+.project-detail .project-card__links { border-top: 1px solid var(--border); padding-top: 1.2rem; }
+
+/* Térközpontosítás: CTA – rács – footer között levegő */
+.featured { margin-bottom: 1rem; }
+.categories { margin: 1.2rem 0 1.5rem; }
+.social-media-profiles { margin-top: 1.5rem; }
+.footer-links { padding: 1rem 0 0.8rem; }
+.footer-links .wrap { display: block; }
+/* kontraszt (WCAG): explicit --muted, ne opacity-csökkentés */
+.footer-links .copyright { color: var(--muted); margin-top: 0.8rem; }
+
+
+/* Vissza az oldal tetejére gomb */
+
+/* ---- HorizonX device mockup showcase (personal-sites részletes oldal) ---- */
+/* A .dmk-* váz a HorizonX laptop/phone-mockup export stage-struktúrája. */
+.ecosystem-showcase { margin-top: var(--au-flow, 2rem); }
+.ecosystem-showcase__grid {
+  display: flex; flex-wrap: wrap; gap: 2rem; align-items: flex-end; justify-content: center;
+}
+.ecosystem-showcase__item {
+  display: flex; flex-direction: column; align-items: center; gap: 0.6rem;
+  text-decoration: none;
+}
+.ecosystem-showcase__item--laptop { flex: 1 1 420px; max-width: 560px; }
+.ecosystem-showcase__item--phone { flex: 0 1 220px; }
+.ecosystem-showcase__label {
+  font-size: 0.8rem; letter-spacing: 0.08em; color: var(--muted);
+}
+.ecosystem-showcase__item:hover .ecosystem-showcase__label { color: var(--link-hover); }
+
+.dmk-frame {
+  display: flex; align-items: center; justify-content: center;
+  width: 100%; overflow: hidden;
+}
+.dmk-viewport {
+  position: relative; box-sizing: border-box; flex: 0 0 auto;
+  width: var(--dmk-viewport-width); max-width: 100%;
+  height: var(--dmk-viewport-height); max-height: 70vh;
+  overflow: hidden; border-radius: var(--dmk-radius, 0);
+  background: var(--dmk-background, transparent);
+  isolation: isolate;
+}
+.dmk-stage { position: absolute; inset: 0; cursor: grab; }
+.dmk-stage:active { cursor: grabbing; }
+.dmk-stage > canvas { display: block; width: 100%; height: 100%; }
+/* progresszív háttér: a stage betöltése előtt a screenshot látszik */
+.dmk-stage--laptop { background: url('/assets/mockups/dev-laptop.webp') center/cover no-repeat; }
+.dmk-stage--phone { background: url('/assets/mockups/blog-phone.webp') center/cover no-repeat; }
+.dmk-stage.canvas-ready { background: none; }
+
+/* kattintásra töltődő 3D mockup overlay-gomb */
+.dmk-load {
+  position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+  z-index: 2; display: inline-flex; align-items: center; gap: 0.45rem;
+  padding: 0.55rem 1.1rem; border-radius: 999px;
+  border: 1px solid var(--border); background: var(--overlay-bg-strong, rgba(33, 33, 33, 0.85));
+  color: var(--text); font: inherit; font-size: 0.85rem; letter-spacing: 0.05em;
+  cursor: pointer; opacity: 0.92; transition: opacity 0.15s ease, border-color 0.15s ease;
+}
+.dmk-load:hover, .dmk-load:focus-visible { opacity: 1; border-color: var(--accent); }
+.dmk-load__icon { font-size: 0.7rem; color: var(--accent); }
+.dmk-load.is-loading { opacity: 0.6; pointer-events: none; }
+.dmk-stage.canvas-ready .dmk-load { display: none; }
+@media (prefers-reduced-motion: reduce) { .dmk-load { transition: none; } }
+
+
+@media only screen and (max-width: 1024px) {
+  /* a desktop menü a dev-en 1024 alatt már ne látszódjon (CQ-panel mód) */
+}
+
+/* == LABS-oldal extrák (a réteg primitívjeire épülve, shim-minta) == */
+.labs-grid {
+  display: grid; gap: 1.2rem;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr));
+  margin-top: 1.6rem;
+}
+@media only screen and (max-width: 900px) {
+  .labs-grid { grid-template-columns: 1fr; }
+}
+.labs-card {
+  padding: 1.2rem 1.3rem;
+  gap: 0.7rem;
+}
+.labs-card:hover { border-color: var(--accent); }
+.labs-card__head { display: flex; align-items: flex-start; justify-content: space-between; gap: 0.8rem; flex-wrap: wrap; }
+.labs-card__title { font-size: 1.08rem; font-weight: 700; margin: 0; color: var(--text); }
+.labs-card__tags { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; margin: 0; padding: 0; }
+.labs-card__tags .au-pill { font-size: 0.7rem; }
+.labs-card__summary { color: var(--muted); font-size: 0.92rem; line-height: 1.55; margin: 0; flex: 1; }
+.labs-card__links { display: flex; flex-wrap: wrap; gap: 0.6rem; padding-top: 0.4rem; }
+/* A .au-pill a saját accent/accent-text színeit viszi – ne írjuk felül;
+   hover: a réteg .au-pill--bordered:hover szerződése (bg transparent →
+   szöveg accent) itt is érvényesül. */
+.labs-card__links a.au-pill {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-size: 0.85rem; font-weight: 600;
+  min-height: 44px;
+  padding: 0.5rem 1.1rem;
+}
+.labs-soon { color: var(--muted); padding: 2.2rem 0 1rem; text-align: center; font-size: 0.92rem; }

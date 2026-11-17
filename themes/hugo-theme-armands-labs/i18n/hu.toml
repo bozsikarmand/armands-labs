@@ -1,0 +1,21 @@
+[ui]
+skipToContent = "Ugrás a főtartalomra"
+nav_home = "Laborok"
+nav_blog = "Blog"
+nav_projects = "Projektek"
+nav_cv = "Önéletrajz"
+nav_site = "Site"
+tagline = "Kísérletek és demók"
+intro = """Kis építések, vizuális kísérletek és élő játékszerek – az
+<a href="https://armands.dev">armands.dev</a> mögötti játszótér. Minden
+itt a Cloudflare free tieren self-hosted."""
+status_badge = "Státusz"
+privacy = "Adatvédelmi irányelveim"
+cookies = "Süti szabályzatom"
+themeToggle = "Váltás sötét és világos téma között"
+selectLanguage = "Nyelv kiválasztása"
+menuOpen = "Menü megnyitása"
+menuClose = "Menü bezárása"
+open_live = "Megnyitás élőben"
+more_info = "Részletek"
+coming_soon = "További kísérletek készülnek a laborban – nézz vissza hamarosan."

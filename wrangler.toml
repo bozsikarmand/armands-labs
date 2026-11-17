@@ -1,0 +1,9 @@
+name = "armands-labs"
+compatibility_date = "2026-11-16"
+
+[assets]
+directory = "public"
+
+# A labs.armands.dev custom domain a workerhez van csatolva (egyszeri
+# --domain flaggel tortent, 2026-11-16); a tovabbi deployok siman
+# `npx wrangler deploy`-dal mennek, a csatolas megmarad.

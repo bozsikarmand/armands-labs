@@ -1,0 +1,30 @@
+{{ define "main" }}
+{{- $langData := index site.Data site.Language.Lang | default (index site.Data "en") -}}
+{{- $experiments := index $langData "experiments" -}}
+<div class="introduction">
+  <h1>{{ .Site.Title }}</h1>
+  <span class="self-identification">{{ i18n "ui.tagline" }}</span>
+</div>
+<div class="biography">
+  <p>{{ i18n "ui.intro" | safeHTML }}</p>
+</div>
+
+<div class="labs-grid">
+  {{ range $experiments }}
+  <article class="labs-card au-card">
+    <div class="labs-card__head">
+      <h2 class="labs-card__title">{{ .title }}</h2>
+      <ul class="labs-card__tags">
+        {{ range .tags }}<li class="au-pill">{{ . }}</li>{{ end }}
+      </ul>
+    </div>
+    <p class="labs-card__summary">{{ .summary }}</p>
+    <div class="labs-card__links">
+      {{ with .links.live }}<a class="au-pill au-pill--bordered" href="{{ . }}" target="_blank" rel="noopener">{{ partial "icon.html" "open-new-window" }} {{ i18n "ui.open_live" }}</a>{{ end }}
+      {{ with .links.details }}<a class="au-pill au-pill--bordered" href="{{ . }}">{{ partial "icon.html" "page" }} {{ i18n "ui.more_info" }}</a>{{ end }}
+    </div>
+  </article>
+  {{ end }}
+</div>
+<p class="labs-soon">{{ i18n "ui.coming_soon" }}</p>
+{{ end }}

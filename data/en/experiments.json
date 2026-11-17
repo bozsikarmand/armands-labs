@@ -1,0 +1,42 @@
+[
+  {
+    "id": "bar-project",
+    "title": "Bar Project",
+    "summary": "Interactive 3D bar visualisation built for a computer graphics course — WebGL, custom shaders and procedural geometry. Click in, orbit around.",
+    "tags": ["WebGL", "Three.js", "GLSL"],
+    "links": {
+      "live": "https://bar.armands.dev",
+      "details": "https://armands.dev/en/projects/bar-project/"
+    }
+  },
+  {
+    "id": "kesesfigyelo",
+    "title": "Késésfigyelő",
+    "summary": "Real-time Budapest transit delay tracker — GTFS-RT feeds collected every minute on the Cloudflare free tier. Live status boxes and top-delayed lines.",
+    "tags": ["GTFS-RT", "Cloudflare", "D1"],
+    "links": {
+      "live": "https://kesesfigyelo.armands.dev",
+      "details": "https://armands.dev/en/projects/kesesfigyelo-v3/"
+    }
+  },
+  {
+    "id": "neumann-archive",
+    "title": "Neumann archive",
+    "summary": "The 2013–14 IKEA \"At Home in the Forest\" competition site resurrected as a fully static, maintenance-free archive — quizzes, galleries and panoramas still work.",
+    "tags": ["Static archive", "WordPress", "History"],
+    "links": {
+      "live": "https://neumann.armands.dev",
+      "details": "https://armands.dev/en/projects/neumann-archive/"
+    }
+  },
+  {
+    "id": "status-page",
+    "title": "Status page",
+    "summary": "Config-as-code status page for the whole armands ecosystem — one status.yml, measured by an independent GitLab CI uptime checker, stored in D1.",
+    "tags": ["Cloudflare Workers", "D1", "Uptime"],
+    "links": {
+      "live": "https://status.armands.dev",
+      "details": "https://armands.dev/en/projects/"
+    }
+  }
+]

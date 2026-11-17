@@ -1,0 +1,27 @@
+baseURL = "https://labs.armands.dev/"
+title = "Armand's Labs"
+theme = ["hugo-theme-armands-labs"]
+defaultContentLanguage = "en"
+defaultContentLanguageInSubdir = true
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term", "RSS", "sitemap"]
+
+[outputs]
+  home = ["HTML"]
+  page = ["HTML"]
+
+[params]
+  description = "Experiments, demos and small builds by Armand Viktor Bozsik."
+
+[module]
+  [[module.mounts]]
+    source = "content/en"
+    target = "content"
+    lang = "en"
+  [[module.mounts]]
+    source = "content/hu"
+    target = "content"
+    lang = "hu"
+  [[module.mounts]]
+    source = "static"
+    target = "static"

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "bar-project",
+    "title": "Bar Projekt",
+    "summary": "Interaktív 3D bár-vizualizáció számítógépes grafika kurzusra – WebGL, saját shaderek és procedurális geometria. Kattints be, forgasd körbe.",
+    "tags": ["WebGL", "Three.js", "GLSL"],
+    "links": {
+      "live": "https://bar.armands.dev",
+      "details": "https://armands.dev/hu/projects/bar-project/"
+    }
+  },
+  {
+    "id": "kesesfigyelo",
+    "title": "Késésfigyelő",
+    "summary": "Budapesti közlekedés valós idejű késésfigyelője – GTFS-RT feedek percenkénti gyűjtése a Cloudflare free tieren. Élő percdobozok és top késett vonalak.",
+    "tags": ["GTFS-RT", "Cloudflare", "D1"],
+    "links": {
+      "live": "https://kesesfigyelo.armands.dev",
+      "details": "https://armands.dev/hu/projects/kesesfigyelo-v3/"
+    }
+  },
+  {
+    "id": "neumann-archive",
+    "title": "Neumann archívum",
+    "summary": "A 2013–14-es IKEA „Otthon az erdőben” pályázat oldala teljesen statikus, karbantartásmentes archívumba fagyasztva – a kvízek, galériák és panorámák ma is működnek.",
+    "tags": ["Statikus archívum", "WordPress", "Történelem"],
+    "links": {
+      "live": "https://neumann.armands.dev",
+      "details": "https://armands.dev/hu/projects/neumann-archive/"
+    }
+  },
+  {
+    "id": "status-page",
+    "title": "Státuszoldal",
+    "summary": "Config-as-code státuszoldal az egész armands-ökoszisztémához – egy status.yml, független GitLab CI uptime-figyelővel, D1-ben tárolva.",
+    "tags": ["Cloudflare Workers", "D1", "Uptime"],
+    "links": {
+      "live": "https://status.armands.dev",
+      "details": "https://armands.dev/hu/projects/"
+    }
+  }
+]

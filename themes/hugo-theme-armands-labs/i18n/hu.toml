@@ -6,9 +6,9 @@ nav_projects = "Projektek"
 nav_cv = "Önéletrajz"
 nav_site = "Site"
 tagline = "Kísérletek és demók"
-intro = """Kis építések, vizuális kísérletek és élő játékszerek – az
-<a href="https://armands.dev">armands.dev</a> mögötti játszótér. Minden
-itt a Cloudflare free tieren self-hosted."""
+intro = """Kis építések, vizuális kísérletek és élő játékszerek, az
+<a href="https://armands.dev">armands.dev</a> mellett az a hely, ahol kipróbálok dolgokat. Minden
+itt a Cloudflare free tieren fut."""
 status_badge = "Státusz"
 privacy = "Adatvédelmi irányelveim"
 cookies = "Süti szabályzatom"
@@ -18,4 +18,4 @@ menuOpen = "Menü megnyitása"
 menuClose = "Menü bezárása"
 open_live = "Megnyitás élőben"
 more_info = "Részletek"
-coming_soon = "További kísérletek készülnek a laborban – nézz vissza hamarosan."
+coming_soon = "További kísérletek majd itt jelennek meg."

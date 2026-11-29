@@ -6,9 +6,9 @@ nav_projects = "Projects"
 nav_cv = "CV"
 nav_site = "Site"
 tagline = "Experiments & demos"
-intro = """Small builds, visual experiments and live toys — the playground
-behind <a href="https://armands.dev">armands.dev</a>. Everything here is
-self-hosted on the Cloudflare free tier."""
+intro = """Small builds, visual experiments and live toys, the side of
+<a href="https://armands.dev">armands.dev</a> where I try things out. Everything here runs
+on the Cloudflare free tier."""
 status_badge = "Status"
 privacy = "Privacy Policy"
 cookies = "Cookie Policy"
@@ -18,4 +18,4 @@ menuOpen = "Open menu"
 menuClose = "Close menu"
 open_live = "Open live"
 more_info = "Details"
-coming_soon = "More experiments are brewing in the lab — check back soon."
+coming_soon = "More experiments will be added here."

@@ -1,9 +1,11 @@
 [en]
   title = "Armand's Labs"
-  languageName = "English"
+  label = "English"
+  contentDir = "content/en"
   weight = 1
 
 [hu]
   title = "Armand laborjai"
-  languageName = "Magyar"
+  label = "Magyar"
+  contentDir = "content/hu"
   weight = 2

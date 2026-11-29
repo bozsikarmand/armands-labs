@@ -1,5 +1,5 @@
 {{ define "main" }}
-{{- $langData := index site.Data site.Language.Lang | default (index site.Data "en") -}}
+{{- $langData := index hugo.Data site.Language.Lang | default (index hugo.Data "en") -}}
 {{- $experiments := index $langData "experiments" -}}
 <div class="introduction">
   <h1>{{ .Site.Title }}</h1>

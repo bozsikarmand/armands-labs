@@ -15,13 +15,5 @@ disableKinds = ["taxonomy", "term", "RSS", "sitemap"]
 
 [module]
   [[module.mounts]]
-    source = "content/en"
-    target = "content"
-    lang = "en"
-  [[module.mounts]]
-    source = "content/hu"
-    target = "content"
-    lang = "hu"
-  [[module.mounts]]
     source = "static"
     target = "static"

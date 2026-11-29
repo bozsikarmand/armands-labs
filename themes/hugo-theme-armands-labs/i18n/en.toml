@@ -1,5 +1,4 @@
 [ui]
-skipToContent = "Skip to main content"
 nav_home = "Labs"
 nav_blog = "Blog"
 nav_projects = "Projects"
@@ -10,12 +9,6 @@ intro = """Small builds, visual experiments and live toys, the side of
 <a href="https://armands.dev">armands.dev</a> where I try things out. Everything here runs
 on the Cloudflare free tier."""
 status_badge = "Status"
-privacy = "Privacy Policy"
-cookies = "Cookie Policy"
-themeToggle = "Switch between dark and light theme"
-selectLanguage = "Select language"
-menuOpen = "Open menu"
-menuClose = "Close menu"
 open_live = "Open live"
 more_info = "Details"
 coming_soon = "More experiments will be added here."

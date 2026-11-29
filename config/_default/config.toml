@@ -1,6 +1,6 @@
 baseURL = "https://labs.armands.dev/"
 title = "Armand's Labs"
-theme = ["hugo-theme-armands-labs"]
+theme = ["hugo-theme-armands-labs", "armands-ui"]
 defaultContentLanguage = "en"
 defaultContentLanguageInSubdir = true
 enableRobotsTXT = true
@@ -17,3 +17,8 @@ disableKinds = ["taxonomy", "term", "RSS", "sitemap"]
   [[module.mounts]]
     source = "static"
     target = "static"
+
+# armands-ui közös nav/lábléc (themes/armands-ui, lásd annak README-jét)
+[params.armandsUI.footer]
+  wrap = true
+  owner = "Armand Viktor Bozsik"

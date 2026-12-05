@@ -36,3 +36,4 @@
   name = "ui.privacy"
   url = "https://armands.site/en/privacy-policy/"
   weight = 20
+  params.icon = "privacy-policy"

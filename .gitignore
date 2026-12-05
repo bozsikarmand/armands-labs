@@ -3,3 +3,5 @@ public/
 .tools/
 node_modules/
 resources/
+public-visual/
+visual/actual/

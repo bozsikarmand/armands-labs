@@ -1,0 +1,31 @@
+{
+  "hugo": "hugo",
+  "hugoArgs": [
+    "--destination",
+    "public-visual",
+    "--baseURL",
+    "http://127.0.0.1:8791"
+  ],
+  "serveDir": "public-visual",
+  "sizes": [
+    390,
+    768,
+    1280,
+    1920
+  ],
+  "themes": [
+    "dark",
+    "monolight"
+  ],
+  "themeStorageKey": "theme",
+  "pages": [
+    {
+      "name": "home-en",
+      "path": "/en/"
+    },
+    {
+      "name": "home-hu",
+      "path": "/hu/"
+    }
+  ]
+}

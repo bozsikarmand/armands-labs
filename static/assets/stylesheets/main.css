@@ -673,45 +673,7 @@ input[type="file"] {
   transition: all 0.3s;
   vertical-align: middle;
 }
-[type="file"] + label.btn-upload {
-  background-color: var(--accent);
-  border-radius: 0;
-  overflow: hidden;
-  width: 100%;
-  height: 300px;
-  box-sizing: border-box;
-}
-[type="file"] + label.btn-upload span {
-  display: inline-block;
-  height: 100%;
-  -webkit-transition: all 0.3s;
-  transition: all 0.3s;
-  width: 100%;
-}
-[type="file"] + label.btn-upload::before {
-  color: var(--accent-text);
-  content: "\f382";
-  font-family: "Font Awesome 5 Free";
-  font-size: 600%;
-  height: 100%;
-  left: 0;
-  line-height: 2.6;
-  position: absolute;
-  top: -180%;
-  -webkit-transition: all 0.3s;
-  transition: all 0.3s;
-  width: 100%;
-}
-[type="file"] + label.btn-upload:hover {
-  background-color: var(--link-hover);
-}
-[type="file"] + label.btn-upload:hover span {
-  -webkit-transform: translateY(300%);
-  transform: translateY(300%);
-}
-[type="file"] + label.btn-upload:hover::before {
-  top: 0;
-}
+/* (a FontAwesome-ikonos .btn-upload sehol sem volt használva – törölve, 2026-12-05) */
 
 
 /*Country flags */

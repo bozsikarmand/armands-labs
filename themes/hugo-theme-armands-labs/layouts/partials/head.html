@@ -8,6 +8,7 @@
 <meta property="og:title" content="Armand's Labs"/>
 <meta property="og:description" content="{{ with .Description }}{{ . }}{{ else }}{{ site.Params.description }}{{ end }}"/>
 <meta property="og:url" content="{{ .Permalink }}"/>
+{{ partial "armands-ui/og.html" (dict "page" . "line" (cond .IsHome (i18n "ui.tagline") .Title)) }}
 <meta name="twitter:title" content="Armand's Labs">
 <meta name="twitter:description" content="{{ with .Description }}{{ . }}{{ else }}{{ site.Params.description }}{{ end }}">
 <meta name="twitter:site" content="@bozsikarmand">

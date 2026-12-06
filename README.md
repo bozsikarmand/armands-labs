@@ -46,7 +46,7 @@ npm test                    # visual regression + responsive audit
 
 - **Deploy:** Cloudflare Workers (static assets only, see
   [`wrangler.toml`](wrangler.toml)). Production build:
-  `bash scripts/with-latest-hugo.sh hugo --gc --minify`, then
+  `bash scripts/with-latest-hugo.sh hugo`, then
   `npx wrangler deploy`. The `labs.armands.dev` custom domain was attached
   once with `--domain` and stays attached. The root redirect to `/en/` is
   `static/_redirects`.

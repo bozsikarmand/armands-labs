@@ -13,3 +13,4 @@ Hugo site for labs.armands.dev: frame page for experiments/demos (bar project, l
 ## Gotchas
 - Neumann/bar archives are intentionally different; do not unify them with the design layer.
 - Shared ecosystem rules (armands-ui design layer, responsiveness, icons, CSP, visual tests) are in AGENTS.md (Hungarian); read it before UI changes.
+- Licence: code MIT, content all rights reserved (`LICENSE`); footer licence line via `[params.armandsUI.footer] license`. Hungarian name order: "Bozsik Armand Viktor" (`[hu.params.armandsUI.footer] owner`).

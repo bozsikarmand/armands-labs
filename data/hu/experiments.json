@@ -1,5 +1,15 @@
 [
   {
+    "id": "narrative-pipeline",
+    "title": "Narrative Pipeline",
+    "summary": "Lokalizációs pipeline Ink-történetekhez Unityben, WebGL demóval: két rövid interaktív történet angolul és magyarul, billentyűzettel is játszható.",
+    "tags": ["Unity", "Ink", "Lokalizáció"],
+    "links": {
+      "live": "https://narrative.armands.dev",
+      "details": "https://github.com/bozsikarmand/narrative-pipeline-unity"
+    }
+  },
+  {
     "id": "bar-project",
     "title": "Bar Projekt",
     "summary": "Interaktív 3D bár-vizualizáció számítógépes grafika kurzusra – WebGL, saját shaderek és procedurális geometria. Kattints be, forgasd körbe.",

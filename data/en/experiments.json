@@ -1,5 +1,15 @@
 [
   {
+    "id": "narrative-pipeline",
+    "title": "Narrative Pipeline",
+    "summary": "Localisation pipeline for Ink stories in Unity, with a WebGL demo: two short interactive stories in English and Hungarian, playable with the keyboard.",
+    "tags": ["Unity", "Ink", "Localisation"],
+    "links": {
+      "live": "https://narrative.armands.dev",
+      "details": "https://github.com/bozsikarmand/narrative-pipeline-unity"
+    }
+  },
+  {
     "id": "bar-project",
     "title": "Bar Project",
     "summary": "Interactive 3D bar visualisation built for a computer graphics course: WebGL, custom shaders and procedural geometry. Click in, orbit around.",

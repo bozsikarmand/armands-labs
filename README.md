@@ -1,12 +1,28 @@
+**English** · [Magyar](README.hu.md)
+
 # armands-labs
 
 Index of experiments and demos of the armands ecosystem:
 <https://labs.armands.dev>. Static [Hugo](https://gohugo.io) site (English
-default, Hungarian second) listing the experiments (bar project, delay
-tracker, Neumann archive, status page) as cards. It uses the shared
+default, Hungarian second) listing the experiments as cards. It uses the shared
 [armands-ui](https://gitlab.com/bozsikarmand/armands-ui) component as a git
 submodule, like armands.dev and armands.site. Served by Cloudflare Workers
 static assets; there is no Worker script.
+
+**Status:** active; started in November 2026.
+
+## Experiments listed
+
+The cards come from `data/{en,hu}/experiments.json`; each links to the live
+demo and to a details page (a project page on armands.dev or a repository).
+
+| Card | Live demo |
+|---|---|
+| Narrative Pipeline – localisation pipeline for Ink stories in Unity, WebGL demo | <https://narrative.armands.dev> |
+| Bar Project – interactive 3D bar visualisation (WebGL, custom shaders) | <https://bar.armands.dev> |
+| Késésfigyelő – Budapest transit delay tracker (GTFS-RT) | <https://kesesfigyelo.armands.dev> |
+| Neumann archive – static archive of a 2013–14 competition site | <https://neumann.armands.dev> |
+| Status page – config-as-code status page for the armands ecosystem | <https://status.armands.dev> |
 
 ## Quick start for reviewers
 
@@ -51,6 +67,11 @@ npm test                    # visual regression + responsive audit
   once with `--domain` and stays attached. The root redirect to `/en/` is
   `static/_redirects`.
 - The cards link to the live experiments, which are separate projects.
+- **Obstacle game:** `deploy/obstacle/` holds a separate static-assets Worker
+  for `obstacle.armands.dev`. `deploy/obstacle/deploy.sh` copies `index.html`,
+  `game/` and `assets/` from the multimedia-assignment repository (by default
+  next to this repository; `REPO` overrides the path) into
+  `deploy/obstacle/site/` (git-ignored) and runs `wrangler deploy`.
 
 ## Adding an experiment
 
@@ -72,6 +93,7 @@ npm test                    # visual regression + responsive audit
 | `static/assets/stylesheets/` | site-specific CSS on top of the armands-ui layer |
 | `visual/` | visual regression runner, responsive audit, baselines |
 | `scripts/with-latest-hugo.sh` | pinned Hugo + Dart Sass download and wrapper |
+| `deploy/obstacle/` | deploy script and Worker config for the obstacle game |
 
 Contributor notes for the whole armands ecosystem (in Hungarian) are in
 [AGENTS.md](AGENTS.md).
@@ -80,3 +102,7 @@ Contributor notes for the whole armands ecosystem (in Hungarian) are in
 
 - **Code** (layouts, styles, scripts, configuration): MIT, see [LICENSE](LICENSE).
 - **Content** (texts under `content/`, photos, drawings, other media): all rights reserved by the respective authors; not covered by the MIT licence.
+
+## Author
+
+Armand Viktor Bozsik – <https://armands.dev>

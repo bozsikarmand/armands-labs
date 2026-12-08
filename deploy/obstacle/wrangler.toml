@@ -1,0 +1,11 @@
+# Obstacle course game (multimedia course, 2019) on obstacle.armands.dev.
+# Static assets only; deploy.sh builds ./site from the multimedia-assignment repository.
+name = "obstacle"
+compatibility_date = "2026-12-08"
+
+[assets]
+directory = "./site"
+
+[[routes]]
+pattern = "obstacle.armands.dev"
+custom_domain = true

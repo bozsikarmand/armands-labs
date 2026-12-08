@@ -6,3 +6,6 @@ resources/
 public-visual/
 visual/actual/
 .wrangler/
+
+# Deploy build output
+deploy/*/site/
